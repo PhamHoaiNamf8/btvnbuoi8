@@ -1,0 +1,142 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  outline: 0;
+  border: 0;
+}
+
+.main {
+    display: flex;
+    margin: 40px ;
+}
+
+img {
+    display: block;
+    height: auto;
+}
+
+a {
+    font-size: 12px;
+    text-decoration: none;
+    color: black;
+    
+}
+
+.main .box-1 .type-1 .text-1 a {
+    max-width: 100%;
+    display: flex;
+    gap: 10px;
+    
+}
+
+.main .box-1 .type-1 .text-1 h4 {
+    margin-top: 10px;
+}
+
+.main .box-1 .type-2 .text-2 h4 {
+    margin-top: 10px;
+}
+
+.main .box-1 .type-3 .text-3 h4 {
+    margin-top: 10px;
+}
+
+.main .box-1 .type-4 .text-4 h4 {
+    margin-top: 10px;
+}
+
+.main .box-1 .type-5 .text-5 h4 {
+    margin-top: 10px;
+}
+
+.main .box-1 .type-1 img {
+    width: 200px;
+    height: 70px;
+}
+
+.main .box-1 .type-2 .text-2 a {
+    max-width: 100%;
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+    
+}
+
+.main .box-1 .type-2 img {
+    width: 200px;
+    height: 70px;
+}
+
+.main .box-1 .type-3 .text-3 a {
+    max-width: 100%;
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+.main .box-1 .type-3 img {
+    width: 200px;
+    height: 70px;
+}
+
+.main .box-1 .type-4 .text-4 a {
+    max-width: 100%;
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.main .box-1 .type-4 img {
+    width: 145px;
+    height: 70px;
+}
+
+.main .box-1 .type-5 .text-5 a {
+    display: flex;
+    max-width: 100%;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.main .box-1 .type-5 img {
+    width: 180px;
+    height: 70px;
+}
+
+.box-2 {
+    margin-right: 20px;
+    margin-left: 20px;
+}
+
+.box-2 h1 {
+    margin-top: 10px;
+    font-size: 2rem;
+}
+
+.box-2 p {
+    margin-top: 10px;
+}
+
+
+
+.main .box-3 .type-6 img {
+    width: 250px;
+    height: 150px;
+}
+
+.main .box-3 .type-6 h4 {
+    
+    margin-top: 10px;
+    
+}
+
+.main .box-3 .type-7 img {
+    margin-top: 30px;
+    width: 250px;
+    height: 150px
+}
+
+
+.main .box-3 .type-7 h4 {
+    margin-top: 10px;
+}
